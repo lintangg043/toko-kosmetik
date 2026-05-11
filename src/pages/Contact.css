@@ -1,0 +1,317 @@
+.contact-page {
+  background: #fff;
+  min-height: 100vh;
+}
+
+.contact-hero {
+  background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 40%, #4a1942 70%, #2d1f2f 100%);
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.8rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.contact-hero p {
+  color: rgba(255,255,255,0.65);
+  font-size: 1rem;
+}
+
+.ct-star {
+  position: absolute;
+  color: #f48fb1;
+  pointer-events: none;
+  animation: ctTwinkle 2.5s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes ctTwinkle {
+  0%, 100% { opacity: 0.1; transform: scale(0.8); }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.3);
+    text-shadow: 0 0 8px #f48fb1, 0 0 20px rgba(244,143,177,0.6);
+  }
+}
+
+.contact-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.contact-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.info-card {
+  background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+  border-radius: 20px;
+  padding: 1.8rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(233,30,140,0.15);
+}
+
+.info-icon { font-size: 2rem; display: block; margin-bottom: 0.8rem; }
+
+.info-card h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.1rem;
+  color: #2d1f1f;
+  margin-bottom: 0.4rem;
+}
+
+.info-desc {
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.3rem;
+}
+
+.info-sub {
+  font-size: 0.78rem;
+  color: #aaa;
+}
+
+.contact-main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.chat-section {
+  background: #fff;
+  border: 1px solid #fce4ec;
+  border-radius: 24px;
+  padding: 2rem;
+}
+
+.chat-section h2,
+.faq-section h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem;
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.3rem;
+}
+
+.chat-subtitle {
+  color: #aaa;
+  font-size: 0.88rem;
+  margin-bottom: 1.5rem;
+}
+
+.quick-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #888;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.quick-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.quick-btn {
+  padding: 0.35rem 0.8rem;
+  background: linear-gradient(135deg, rgba(233,30,140,0.06), rgba(156,39,176,0.06));
+  border: 1px solid rgba(233,30,140,0.2);
+  border-radius: 50px;
+  font-size: 0.78rem;
+  color: #e91e8c;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+
+.quick-btn:hover {
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  color: #fff;
+  border-color: transparent;
+}
+
+.chat-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d1f1f;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #fce4ec;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-family: 'DM Sans', sans-serif;
+  color: #2d1f1f;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #e91e8c;
+}
+
+.btn-send {
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(233,30,140,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-send:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(233,30,140,0.4);
+}
+
+.success-box {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(233,30,140,0.05), rgba(156,39,176,0.05));
+  border-radius: 16px;
+  border: 1px solid #fce4ec;
+}
+
+.success-icon { font-size: 3rem; display: block; margin-bottom: 1rem; }
+
+.success-box h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.5rem;
+  color: #2d1f1f;
+  margin-bottom: 0.5rem;
+}
+
+.success-box p {
+  color: #888;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.btn-reset {
+  padding: 0.7rem 1.8rem;
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-reset:hover { opacity: 0.9; }
+
+.faq-section {
+  background: #fff;
+  border: 1px solid #fce4ec;
+  border-radius: 24px;
+  padding: 2rem;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.faq-item {
+  border: 1px solid #fce4ec;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.faq-item.open {
+  box-shadow: 0 4px 15px rgba(233,30,140,0.1);
+  border-color: rgba(233,30,140,0.3);
+}
+
+.faq-q {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #2d1f1f;
+  text-align: left;
+  gap: 0.5rem;
+}
+
+.faq-item.open .faq-q {
+  color: #e91e8c;
+}
+
+.faq-arrow {
+  font-size: 0.7rem;
+  color: #e91e8c;
+  flex-shrink: 0;
+}
+
+.faq-a {
+  padding: 0 1rem 1rem;
+  font-size: 0.85rem;
+  color: #777;
+  line-height: 1.7;
+  border-top: 1px solid #fce4ec;
+  padding-top: 0.8rem;
+}

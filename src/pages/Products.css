@@ -1,0 +1,213 @@
+.products-page {
+  background: #fff;
+  min-height: 100vh;
+}
+
+.products-hero {
+  background: linear-gradient(135deg, #1a0a2e 0%, #2d1b4e 35%, #4a1942 65%, #2d1020 100%);
+  text-align: center;
+  padding: 3rem 2rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.products-hero-inner { position: relative; z-index: 1; }
+
+.prod-star {
+  position: absolute;
+  color: #f48fb1;
+  pointer-events: none;
+  animation: prodTwinkle 2.5s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes prodTwinkle {
+  0%, 100% { opacity: 0.1; transform: scale(0.8); }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.3);
+    text-shadow: 0 0 8px #f48fb1, 0 0 20px rgba(244,143,177,0.5);
+  }
+}
+
+.products-hero h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.products-hero p {
+  color: rgba(255,255,255,0.65);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-wrap {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 480px;
+  z-index: 1;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem 1.2rem 0.75rem 2.8rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  color: #2d1f1f;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.products-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.cat-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.2rem;
+  border: 1.5px solid #fce4ec;
+  background: #fff;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #888;
+  transition: all 0.2s;
+}
+
+.cat-tab:hover { border-color: #e91e8c; color: #e91e8c; }
+
+.cat-tab.active {
+  background: linear-gradient(135deg, #e91e8c, #9c27b0);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(233,30,140,0.25);
+}
+
+.result-count { font-size: 0.9rem; color: #aaa; margin-bottom: 1.5rem; }
+.result-count strong { color: #e91e8c; }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  text-decoration: none;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #fce4ec;
+  background: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(233,30,140,0.15);
+}
+
+/* FOTO PRODUK */
+.product-img {
+  background: linear-gradient(135deg, #fdf0f5, #f8f0ff);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .product-photo {
+  transform: scale(1.05);
+}
+
+.product-tag {
+  position: absolute;
+  top: 10px; left: 10px;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 50px;
+  z-index: 1;
+}
+
+.product-body { padding: 1rem; }
+
+.product-category {
+  font-size: 0.75rem;
+  color: #e91e8c;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.product-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2d1f1f;
+  margin: 0.3rem 0;
+  line-height: 1.4;
+}
+
+.product-desc {
+  font-size: 0.82rem;
+  color: #aaa;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  color: #e91e8c;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.product-arrow { color: #e91e8c; }
+
+.empty-state {
+  text-align: center;
+  padding: 4rem;
+  grid-column: 1 / -1;
+  color: #ccc;
+}
+
+.empty-state span { font-size: 3rem; display: block; margin-bottom: 1rem; }
